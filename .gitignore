@@ -1,5 +1,5 @@
 # Generated toy Monte Carlo results
-toy_fit_results.txt
+toy_fit_results.npz
 
 # Virtual environments
 .venv/
