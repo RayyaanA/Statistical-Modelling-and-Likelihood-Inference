@@ -106,7 +106,7 @@ The ten figures are saved individually in the [`figures/`](figures/) directory, 
 
 ## Running the Code
 
-The main analysis is contained in `statistical_modelling.py`.
+The main analysis is contained in `Statistical Analysis.py`.
 
 Ensure that Python and the required packages are installed, and that the original dataset, `student_dataset_11.npz`, is located in the same working directory as the Python script.
 
@@ -119,7 +119,7 @@ python -m pip install numpy matplotlib iminuit
 Run the analysis using:
 
 ```bash
-python statistical_modelling.py
+python "Statistical Analysis.py"
 ```
 
 The script performs the original data fit, parameter uncertainty and correlation analysis, theoretical comparisons, bias correction and toy Monte Carlo study.
