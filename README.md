@@ -95,7 +95,7 @@ Each figure contains three panels:
 2. **Fitted uncertainties:** Distribution of the estimated parameter uncertainties across the pseudo-experiments.
 3. **Pull distributions:** Distribution of normalised deviations between fitted and generating parameter values, compared with a Gaussian distribution.
 
-The ten figures are saved individually in the `figures/` directory, named `toy_study_a1.png` through `toy_study_a10.png`. For further details about the figures and their interpretation, see the [figures documentation](figures/README.md).
+The ten figures are saved individually in the [`figures/`](figures/) directory, named `toy_study_a1.png` through `toy_study_a10.png`. For further details about the figures and their interpretation, see the [figures documentation](figures/README.md).
 
 ## Technologies
 
