@@ -12,8 +12,6 @@
 # - Running pseudo-experiments to investigate parameter bias and uncertainty
 #   coverage using pull distributions.
 
-#The original dataset is not included in this repository.
-
 import sys
 import numpy as np
 import matplotlib.pyplot as plt
