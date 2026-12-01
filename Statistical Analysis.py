@@ -563,18 +563,3 @@ for ip, pname in enumerate(PARAM_NAMES):
             print("  [FLAG] Uncertainties may be overestimated (over-coverage)")
 
 print("\n[INFO] Done. One PNG file per parameter has been written.")
-
-# -----------------------------
-# The code uses iMinuit to fit the data in four measured parameters - theta_k, theta_l, phi and qsq - to the 10 physics observables a1-a10 we wish to measure and gives the error matrix 
-# -----------------------------
-# 1. What are the 1sigma uncertainties for each of the observables a1 - a10 ?
-# -----------------------------
-# 2. The theoretical prediction for [a5] is [0.07861+-0.00243] and for [a9] is [0.061072+-0.000957], state how many sigma apart your fit values and these theory predictions are and whether you therefore think they are in agreement or not? 
-# -----------------------------
-# 3. Using a separate, unrelated sample of events, it is determined that the experiment gives a bias on the observable [a5]: [-0.0023+-0.0185]. What is your updated estimate of [a5]?
-# -----------------------------
-# 4. Which of the observables are correlated at a level > 60% ?
-# -----------------------------
-# -----------------------------
-# 5. By generating toy experiments from the fitted PDF, establish which variables have a bias and/or under(over-)cover the uncertainties by fitting a Gaussian to the pull distribution
-# -----------------------------
