@@ -31,4 +31,4 @@ Ten PNG files are generated, one for each fitted parameter:
 - `toy_study_a9.png`
 - `toy_study_a10.png`
 
-All figures are generated automatically when `statistical_modelling.py` is run.
+All figures are generated automatically when `Statistical Analysis.py` is run. The script saves the generated PNG files in the current working directory; the copies included in this repository are stored in this `figures/` directory.
