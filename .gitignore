@@ -1,0 +1,17 @@
+
+# Generated toy Monte Carlo results
+toy_fit_results.npz
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary log files
+*.log
