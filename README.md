@@ -124,7 +124,7 @@ python statistical_modelling.py
 
 The script performs the original data fit, parameter uncertainty and correlation analysis, theoretical comparisons, bias correction and toy Monte Carlo study.
 
-It also saves the toy fit results and generates ten three-panel PNG figures in the figures/ directory.
+It also saves the toy fit results and generates ten three-panel PNG figures in the current working directory. The copies of these figures included in this repository are stored in the [`figures/`](figures/) directory.
 
 ## Skills Demonstrated
 
